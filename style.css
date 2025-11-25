@@ -1,0 +1,53 @@
+h1{
+color:C21010;
+font-size:45px;
+margin-right: 80px;
+}
+
+body {
+text-align:justify;
+background-color:#EDDCAF;
+color:black;
+font-family: "Roboto", sans-serif;
+}
+
+#rouge{
+color:#DE743A;
+}
+
+.text{
+	margin:80px;
+	padding: 40px;
+	border: 5px solid darkred;
+}
+
+div{
+margin: 80px;
+}
+
+.flex{
+	display: flex;
+}
+
+.border {
+	border: 5px solid darkred;
+	margin:70px;
+}
+
+#margin {
+	margin : 10px;
+}
+
+#space {
+	margin: 70px;
+	border: 70px;
+}
+
+.min {
+	display:flex;
+	align-item:center;
+	justify-content: space-between;
+	
+.min p {
+	padding-left:30px;
+}
